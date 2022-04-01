@@ -43,3 +43,6 @@ co2rona
 oases
 fit
 st.iff
+mass
+foot
+age
